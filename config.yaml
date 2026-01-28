@@ -1,0 +1,28 @@
+# config.yaml
+llm:
+  baian_api_key: ""  # 替换为你的百炼 API Key
+  model_name: "qwen3-max"
+  embedding_model: "text-embedding-v2"
+
+vector_db:
+  type: "zilliz"
+  uri: ""        # 替换为你的 Zilliz Cloud Endpoint
+  token: ""
+  collection_name: "test_context"
+  dim: 1536
+
+ingestion:
+  max_levels: 8
+  min_levels: 3
+  enable_recursive_split: true
+
+retrieval:
+  top_k_docs: 3
+  max_levels_to_consider: 10
+
+storage:
+  metadata_db_url: "sqlite:///./data/metadata.db"
+
+app:
+  host: "127.0.0.1"
+  port: 8000
